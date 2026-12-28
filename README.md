@@ -32,7 +32,7 @@ Database credentials are managed through environment variables to keep sensitive
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/sachin-raghuwanshi99/CurdSpringBoot
+   git clone https://github.com/sachin-raghuwanshi99/CURDSpringBoot
    ```
 
 2. Navigate to the project directory.
